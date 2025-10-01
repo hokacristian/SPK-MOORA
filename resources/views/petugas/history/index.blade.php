@@ -25,7 +25,7 @@
                         <td>{{ $examination->donor->name }}</td>
                         <td>{{ $examination->examination_date->format('d M Y') }}</td>
                         <td>
-                            @if($examination->status == 'Layak')
+                            @if($examination->status == 'layak')
                                 <span class="badge bg-success-lt">Layak</span>
                             @else
                                 <span class="badge bg-danger-lt">Tidak Layak</span>

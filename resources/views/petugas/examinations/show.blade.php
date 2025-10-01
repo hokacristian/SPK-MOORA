@@ -8,8 +8,8 @@
         <div class="card card-lg">
             <div class="card-body text-center">
                 <p class="text-muted">Status Kelayakan untuk Pendonor</p>
-                <h1 class="display-4 fw-bold my-3 
-                    @if($examination->status == 'Layak') text-success @else text-danger @endif">
+                <h1 class="display-4 fw-bold my-3
+                    @if($examination->status == 'layak') text-success @else text-danger @endif">
                     {{ strtoupper($examination->status) }}
                 </h1>
                 <h3>Skor Akhir: <span class="fw-bold">{{ number_format($examination->final_score, 5) }}</span></h3>
